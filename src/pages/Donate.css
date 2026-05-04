@@ -1,0 +1,84 @@
+.donate-page { background: #f0fdf6; min-height: 100vh; }
+
+.donate-hero {
+  background: linear-gradient(135deg, #0a4a35, #1a7a55);
+  padding: 80px 24px 50px;
+  text-align: center;
+}
+
+.donate-title { font-family: 'Fraunces', serif; font-size: 42px; font-weight: 700; color: white; margin-bottom: 12px; }
+.donate-sub { font-size: 16px; color: rgba(255,255,255,0.7); }
+
+.donate-body {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 24px 60px;
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.donate-info { padding: 8px; }
+.info-title { font-family: 'Fraunces', serif; font-size: 26px; color: #0a4a35; margin-bottom: 24px; }
+
+.info-item {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  align-items: flex-start;
+}
+
+.info-icon { font-size: 28px; flex-shrink: 0; }
+.info-item h4 { font-size: 15px; font-weight: 600; color: #0a4a35; margin-bottom: 4px; }
+.info-item p { font-size: 13px; color: #4a7060; line-height: 1.5; }
+
+.donate-stats-mini {
+  background: #0a4a35;
+  border-radius: 20px;
+  padding: 20px 24px;
+  display: flex;
+  gap: 24px;
+  margin-top: 8px;
+}
+
+.dsm-item { text-align: center; flex: 1; }
+.dsm-num { display: block; font-family: 'Fraunces', serif; font-size: 28px; color: #22c882; font-weight: 700; }
+.dsm-label { font-size: 12px; color: rgba(255,255,255,0.6); }
+
+.donate-form-wrap { padding: 36px; border: 1px solid #c8e8d8; }
+.form-title { font-family: 'Fraunces', serif; font-size: 24px; color: #0a4a35; margin-bottom: 6px; }
+.form-subtitle { font-size: 14px; color: #4a7060; margin-bottom: 28px; }
+
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+.submit-btn { width: 100%; justify-content: center; padding: 14px; font-size: 16px; margin-top: 8px; }
+
+/* Success */
+.success-screen {
+  max-width: 500px;
+  margin: 80px auto;
+  padding: 24px;
+  text-align: center;
+}
+
+.success-emoji { font-size: 72px; margin-bottom: 20px; }
+.success-title { font-family: 'Fraunces', serif; font-size: 32px; color: #0a4a35; margin-bottom: 12px; }
+.success-desc { font-size: 16px; color: #4a7060; margin-bottom: 28px; line-height: 1.6; }
+
+.success-card {
+  background: white;
+  border: 1px solid #c8e8d8;
+  border-radius: 16px;
+  padding: 20px 24px;
+  margin-bottom: 28px;
+  text-align: left;
+}
+
+.success-card p { font-size: 15px; color: #0a4a35; padding: 6px 0; border-bottom: 1px solid #f0fdf6; }
+.success-card p:last-child { border-bottom: none; }
+
+@media (max-width: 768px) {
+  .donate-body { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+}

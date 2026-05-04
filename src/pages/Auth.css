@@ -1,0 +1,69 @@
+.auth-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.auth-left {
+  background: linear-gradient(160deg, #0a4a35 0%, #1a7a55 100%);
+  padding: 80px 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.auth-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 48px; }
+.auth-logo { font-size: 32px; background: rgba(255,255,255,0.15); width: 52px; height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center; }
+.auth-brand-name { font-family: 'DM Sans', sans-serif; font-size: 22px; font-weight: 700; color: white; }
+
+.auth-headline { font-family: 'Fraunces', serif; font-size: 42px; font-weight: 700; color: white; line-height: 1.2; margin-bottom: 16px; }
+.auth-tagline { font-size: 16px; color: rgba(255,255,255,0.7); line-height: 1.6; margin-bottom: 40px; max-width: 340px; }
+
+.auth-stats { display: flex; gap: 32px; }
+.auth-stat { display: flex; flex-direction: column; }
+.as-num { font-family: 'Fraunces', serif; font-size: 32px; color: #22c882; font-weight: 700; }
+.as-label { font-size: 13px; color: rgba(255,255,255,0.6); }
+
+.role-cards { display: flex; gap: 16px; }
+.role-card {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 16px;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-size: 28px;
+}
+.role-card span { font-size: 13px; color: white; font-weight: 500; }
+
+.auth-right {
+  background: #f0fdf6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 48px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px;
+  border: 1px solid #c8e8d8;
+}
+
+.auth-title { font-family: 'Fraunces', serif; font-size: 28px; color: #0a4a35; margin-bottom: 6px; }
+.auth-sub { font-size: 15px; color: #4a7060; margin-bottom: 28px; }
+
+.auth-btn { width: 100%; justify-content: center; padding: 14px; font-size: 16px; margin-top: 8px; }
+
+.auth-switch { text-align: center; font-size: 14px; color: #4a7060; margin-top: 20px; }
+.auth-switch a { color: #0a4a35; font-weight: 600; text-decoration: none; }
+.auth-switch a:hover { text-decoration: underline; }
+
+@media (max-width: 768px) {
+  .auth-page { grid-template-columns: 1fr; }
+  .auth-left { padding: 100px 24px 40px; }
+  .auth-right { padding: 24px; }
+}

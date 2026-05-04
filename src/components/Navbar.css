@@ -1,0 +1,111 @@
+.navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 16px 32px;
+  transition: all 0.3s ease;
+}
+
+.navbar.scrolled {
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #c8e8d8;
+  padding: 12px 32px;
+  box-shadow: 0 4px 20px rgba(10,74,53,0.08);
+}
+
+.navbar-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.logo-icon {
+  width: 36px; height: 36px;
+  background: #0a4a35;
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px;
+}
+
+.logo-text {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 18px;
+  color: #0a4a35;
+  font-weight: 400;
+}
+.logo-text b { font-weight: 700; }
+
+.navbar-links {
+  display: flex;
+  gap: 32px;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  font-size: 15px;
+  color: #4a7060;
+  font-weight: 500;
+  transition: color 0.2s;
+  position: relative;
+}
+
+.navbar-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px; left: 0; right: 0;
+  height: 2px;
+  background: #22c882;
+  transform: scaleX(0);
+  transition: transform 0.2s;
+}
+
+.navbar-links a:hover, .navbar-links a.active {
+  color: #0a4a35;
+}
+
+.navbar-links a:hover::after, .navbar-links a.active::after {
+  transform: scaleX(1);
+}
+
+.navbar-actions { display: flex; gap: 12px; align-items: center; }
+
+.btn-nav-outline {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: #0a4a35;
+  padding: 8px 20px;
+  border: 1.5px solid #0a4a35;
+  border-radius: 50px;
+  transition: all 0.2s;
+}
+.btn-nav-outline:hover { background: #0a4a35; color: white; }
+
+.btn-nav-solid {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: white;
+  padding: 8px 20px;
+  background: #0a4a35;
+  border-radius: 50px;
+  transition: all 0.2s;
+}
+.btn-nav-solid:hover { background: #22c882; color: #0a4a35; }
+
+.navbar-logo-img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  border-radius: 50%;
+}
